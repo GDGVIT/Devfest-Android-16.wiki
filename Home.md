@@ -89,6 +89,18 @@ _BASE URL:_ base
 
 ***
 
+##CHAT BOT<br/>
+base_faq_url will be different from base<br/>
+**URL**: base_faq_url/faq <br/>
+**TYPE**: GET <br/>
+**PARAMS**: <br/> 
+  * _email:_ user_email <br/>
+  * question:asked_question<br/>
+**RESPONSE**: <br/>
+    `{"status" : status_code, "message" : status_message,  "answer": question's_answer}`
+
+***
+
 ### Some JSON field marked with star
 
 * slot_countdown_time: User can trigger the slot machine only after few interval of time. Every time he/she triggers, the countdown will sync with server. Even if user logout from app, next time he logs in, the timer begins from synced time. At start the value from server will be 0.
