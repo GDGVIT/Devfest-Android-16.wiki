@@ -44,7 +44,7 @@ baseFaqUrl will be different from base
 **TYPE**: GET <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
-  * _question:asked_question<br/>
+  * question:asked_question<br/>
 **RESPONSE**: <br/>
     `{"status" : status_code, "message" : status_message,  "answer": question's_answer}`
 
