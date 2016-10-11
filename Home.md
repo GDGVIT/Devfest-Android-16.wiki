@@ -39,14 +39,14 @@ _BASE URL:_ base
 
 
 ## FAQ:
-**URL**: base/faq <br/>
-**TYPE**: POST <br/>
+baseFaqUrl will be different from base
+**URL**: baseFaqUrl/faq <br/>
+**TYPE**: GET <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
-  * _auth_token:_ authentication_token <br/>
-  * 
+  * _question:asked_question<br/>
 **RESPONSE**: <br/>
-    `{"status" : status_code, "message" : status_message, "faqs" : [object-array of faqs of format-> { "question" : question_description, "answer": question's_answer}]}`
+    `{"status" : status_code, "message" : status_message,  "answer": question's_answer}`
 
 
 ***
