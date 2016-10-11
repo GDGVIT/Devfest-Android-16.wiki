@@ -38,8 +38,8 @@ _BASE URL:_ base
 ***
 
 
-## FAQ:
-baseFaqUrl will be different from base
+## FAQ:<br/>
+baseFaqUrl will be different from base<br/>
 **URL**: baseFaqUrl/faq <br/>
 **TYPE**: GET <br/>
 **PARAMS**: <br/> 
