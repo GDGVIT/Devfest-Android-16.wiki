@@ -38,15 +38,15 @@ _BASE URL:_ base
 ***
 
 
-## FAQ:<br/>
-baseFaqUrl will be different from base<br/>
-**URL**: baseFaqUrl/faq <br/>
-**TYPE**: GET <br/>
+## FAQ:
+**URL**: base/faq <br/>
+**TYPE**: POST <br/>
 **PARAMS**: <br/> 
   * _email:_ user_email <br/>
-  * question:asked_question<br/>
+  * _auth_token:_ authentication_token <br/>
+  * 
 **RESPONSE**: <br/>
-    `{"status" : status_code, "message" : status_message,  "answer": question's_answer}`
+    `{"status" : status_code, "message" : status_message, "faqs" : [object-array of faqs of format-> { "question" : question_description, "answer": question's_answer}]}`
 
 
 ***
