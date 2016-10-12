@@ -90,7 +90,7 @@ _BASE URL:_ base
 ***
 
 ##CHAT BOT<br/>
-base_faq_url will be different from base<br/>
+base_faq_url :https://arcane-stream-72838.herokuapp.com<br/>
 **URL**: base_faq_url/faq <br/>
 **TYPE**: GET <br/>
 **PARAMS**: <br/> 
